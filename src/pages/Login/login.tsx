@@ -26,43 +26,35 @@ export default function Login() {
                         <FaTooth color="white" size={35} />
                         <h1>MAC ODONTOLOGIA</h1>
                     </div>
-
                     <div className={styles.leftText}>
                         <h2>
                             Seu sorriso merece cuidado, conforto e confiança.
                         </h2>
-
                         <p>
                             Na MAC Odontologia, unimos tecnologia,
                             atendimento humanizado e profissionais
                             dedicados para transformar sua experiência.
                         </p>
                     </div>
-
                 </section>
-
                 <section className={styles.rightSide}>
                     <h1>Login</h1>
-
                     <section className={styles.signUp}>
                         <button>
                             <FcGoogle size={30} />
                             Sign Up with Google
                         </button>
-
                         <button>
                             <RiFacebookBoxFill fill="darkblue" size={30} />
                             Sign Up with Facebook
                         </button>
                     </section>
-
                     <h2>
                         <span>-</span>OR<span>-</span>
                     </h2>
-
                     <form className={styles.form} onSubmit={handleSubmit} >
-                        <input type="text"  onChange={(e) => setEmail(e.target.value)} placeholder="Email" />
-                        <input type="password"  onChange={(e) => setPass(e.target.value)} placeholder="Senha" />
+                        <input type="text" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email" />
+                        <input type="password" value={pass} onChange={(e) => setPass(e.target.value)} placeholder="Senha" />
                         <button type="submit">Sign Up</button>
                         <p>
                             Esqueceu a senha?

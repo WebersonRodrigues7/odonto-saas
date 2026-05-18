@@ -1,0 +1,26 @@
+.miniCards {
+  display: flex;
+  align-items: center;
+  padding-bottom: 50px;
+}
+
+.miniCards img {
+  width: 70px;
+}
+
+.miniCards div p {
+  width:250px;
+  text-indent: 5px;
+  color: rgb(112, 112, 112);
+  font-size: clamp(13px, 1vw, 25px);
+}
+
+.miniCards h3 {
+  color: #132d5c;
+}
+
+.miniCards div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}

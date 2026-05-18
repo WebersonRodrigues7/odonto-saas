@@ -1,5 +1,5 @@
 import { Route, Routes } from 'react-router-dom'
-import Login from './pages/login'
+import Login from './pages/Login/login'
 import Dashboard from './pages/Dashboard/Dashboard'
 
 function App() {

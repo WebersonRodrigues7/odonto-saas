@@ -1,0 +1,10 @@
+.cards {
+    display: flex;
+    flex-direction: column;
+    background-color: red;
+}
+
+.cards img {
+    width: 70px;
+}
+

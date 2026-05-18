@@ -1,0 +1,226 @@
+.main {
+  background-color: #b3b8cc;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  font-family: arial;
+}
+
+.aboutUs {
+  background-color: #bcc4f3;
+  width: 100%;
+  min-height: 600px;
+
+  display: flex;
+  padding-top: 150px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.aboutUs .left {
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  width: 50%;
+  margin-left: 150px;
+  gap: 20px;
+}
+
+.left h2 {
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.493),
+    rgba(255, 255, 255, 0)
+  );
+  width: fit-content;
+  min-width: 280px;
+  border-radius: 20px;
+  padding: 5px 20px;
+}
+
+.left h1 {
+  font-size: clamp(28px, 5vw, 70px);
+  max-width: 700px;
+}
+
+.left p {
+  max-width: 600px;
+}
+
+.left div {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.left button {
+  color: white;
+  width: 200px;
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+}
+
+.left .allServicesButton {
+  background-color: #1662f2;
+  font-weight: bold;
+}
+
+.left .contactButton {
+  background-color: transparent;
+  width: 150px;
+  border: 1px solid white;
+}
+
+.aboutUs .right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.aboutUs .right img {
+  width: clamp(220px, 35vw, 500px);
+  height: auto;
+  object-fit: contain;
+}
+
+.reasonsApp {
+  background-color: #f5f5f5;
+  height: 100%;
+  padding-top: 50px;
+  border-bottom: 1px solid rgb(119, 118, 118);;
+}
+
+.makeApp {
+  padding: 50px;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+  max-width: clamp(300px, 90vw, 1000px);
+  margin: auto;
+  display: flex;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.603);
+}
+
+.makeApp h1 {
+  padding-right: 40px;
+  margin: auto 0px;
+}
+
+.makeApp form {
+  width: clamp(400px, 5vw, 1000px);
+  display: grid;
+  grid-template-columns: 20% 20% 20%;
+  gap: 10px 90px;
+  border-left: 3px solid #1662f2;
+  padding-left: 50px;
+}
+
+.makeApp form input {
+  border: none;
+  padding: 10px;
+  width: 150px;
+  border-radius: 15px;
+  background-color: #eef2f5;
+  color: #4a4d50;
+}
+
+.makeApp form input:focus {
+  outline: none;
+}
+
+.makeApp form button {
+  border: none;
+  background-color: #1662f2;
+  color: white;
+  font-weight: bold;
+  border-radius: 15px;
+  width: 150px;
+}
+
+.reasons {
+  display: flex;
+  
+  justify-content: center;
+  margin-top:50px;
+  gap: 30px;
+  flex-wrap: wrap;
+  
+}
+
+.services {
+  background-color: #f5f5f5;
+}
+
+
+
+@media (max-width: 1000px) {
+ .makeApp form {
+  display: grid;
+  grid-template-columns: 20% 20%;
+ }
+}
+
+@media (max-width: 768px) {
+  .aboutUs {
+    flex-direction: column;
+    text-align: center;
+    padding: 150px 20px;
+  }
+
+  .aboutUs .left,
+  .aboutUs .right {
+    margin: 0;
+    width: 100%;
+    align-items: center;
+  }
+
+  .left h2 {
+    font-size: 1em;
+  }
+
+  .left h1,
+  .left p {
+    width: 100%;
+  }
+
+  .left div {
+    justify-content: center;
+  }
+
+  .aboutUs .right {
+    display: none;
+  }
+
+  .makeApp {
+    display: flex;
+    flex-direction: column;
+    
+  }
+  .makeApp h1 {
+    padding: 0px 0px 30px;
+    text-align: center;
+  }
+  .makeApp form {
+    border-left: none;
+    padding: 30px;
+    place-items: center;
+    width: 100%;
+    grid-template-columns: 1fr;
+    border-top: 3px solid #1662f2;
+  }
+
+  .makeApp form input {
+    width: 100%
+  }
+
+  .makeApp form button {
+    padding: 10px;
+    width: 100%;
+  }
+
+  
+}

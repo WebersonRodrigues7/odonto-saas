@@ -1,6 +1,9 @@
+
 .main {
-  background-color: #b3b8cc;
+  background: linear-gradient(#bcc4f3bb, #bcc4f3bb), url("/odonto.jpg");
   width: 100%;
+  background-size: cover;
+  background-position: center ;
   height: 100vh;
   display: flex;
   justify-content: center;
